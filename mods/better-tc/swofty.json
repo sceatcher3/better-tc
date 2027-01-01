@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "sceatcher3.better-tc",
+  "name": "Better TC",
+  "version": "0.4.0",
+  "author": "sceatcher3",
+  "description": "Smoother, faster traction control under full TC for F1 25's F1 cars and the SWOFTY season packs: the assist still holds the stock slip limit, but engages progressively instead of cutting and re-applying the throttle in a cycle.",
+  "license": "MIT",
+  "kind": ["files"],
+  "category": "performance",
+  "compat": {
+    "game": "f1_25",
+    "launcher": ">=1.7.0"
+  }
+}

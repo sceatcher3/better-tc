@@ -1,0 +1,11 @@
+# Working material: large, regenerable, or an upstream clone (not part of the project)
+_research/
+_work/
+swofty-test/
+
+# Generated packages (built from mods/better-tc and attached to releases)
+dist/
+
+# Local noise
+*.log
+*.tmp
